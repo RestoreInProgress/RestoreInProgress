@@ -1,7 +1,7 @@
 ### `~ $ whoami`
 
 ```text
-james d'angelo — open-source maintainer
+James DAngelo — open-source maintainer
 ```
 
 ### `~ $ ls projects --sort=stars`
